@@ -1,0 +1,21 @@
+{
+  "name": "paperdesk",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev:web": "vite --host 127.0.0.1 --port 1420",
+    "dev": "tauri dev",
+    "build": "vite build",
+    "build:app": "tauri build",
+    "tauri": "tauri"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.8.4",
+    "vite": "^7.1.5"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.13.0",
+    "lucide": "^1.90.0"
+  }
+}
